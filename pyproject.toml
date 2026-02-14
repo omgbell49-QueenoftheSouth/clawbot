@@ -1,0 +1,8 @@
+[project]
+name = "bell-v2"
+version = "0.1.0"
+description = "Bell V2 autonomous self-improving clawdbot scaffold"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
