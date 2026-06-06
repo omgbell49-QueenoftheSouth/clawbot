@@ -1,4 +1,4 @@
-# Bell V2 – Autonomous Self-Improving Clawdbot
+Himothy – Autonomous Self-Improving Clawdbot
 
 Initial local-first scaffold for a modular autonomous operator system:
 - Perception
